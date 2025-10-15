@@ -1,0 +1,43 @@
+body {
+  background-color: rgb(60, 60, 60);
+}
+
+h1 {
+  color: greenyellow;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+  color: rgb(255, 255, 255);
+}
+
+.maincontainer {
+/*  border-style: solid;
+  border-color: blue;*/
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.subcontainer {
+/*  border-style: solid;
+  border-color: green;*/
+  text-align: center;
+}
+
+.button {
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  background-color: green;
+}
+
+area.debug{
+  outline: 2px solid red;
+}
